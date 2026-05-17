@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xmlns:context="http://www.springframework.org/schema/context"
+ xmlns:p="http://www.springframework.org/schema/p"
+xmlns:util="http://www.springframework.org/schema/util"
+ xsi:schemaLocation="
+ http://www.springframework.org/schema/beans 
+ https://www.springframework.org/schema/beans/spring-beans.xsd
+ http://www.springframework.org/schema/context 
+ https://www.springframework.org/schema/context/spring-context.xsd
+ http://www.springframework.org/schema/util 
+ https://www.springframework.org/schema/util/spring-util.xsd
+ ">
+
+<!-- Spring Stand Alone List -->
+<util:list list-class="java.util.ArrayList" id="MembersName">
+	<value>Ram Prasad Rathore</value>
+	<value>Sheela Rathore</value>
+	<value>Karan Rathore</value>
+	<value>Chanchal Rathore</value>
+	<value>Harsh Rathore</value>
+	<value>Akash Rathore</value>
+</util:list>
+
+<util:map map-class="java.util.HashMap" id="MembersAge">
+	<entry key="Father-age" value="60"/>
+	<entry key="Mother-age" value="58"/>
+	<entry key="Elder_Brother-age" value="30"/>
+	<entry key="Sister-in-law-age" value="29"/>
+	<entry key="My-age" value="25"/>
+	<entry key="Younger_Brother-age" value="22"/>
+</util:map>
+
+<util:properties id="MembersDetail">
+	<prop key="Father_Occupation">Business Man</prop>
+	<prop key="Mother_Occupation">Home Maker</prop>
+	<prop key="Elder_Brother_Occupation">Software Engineer</prop>
+	<prop key="Sister_In_Law_Occupation">Home Maker</prop>
+	<prop key="My_Occupation">Student</prop>
+	<prop key="Youger_Brother_Occupation">Student</prop>
+</util:properties>
+
+<bean class="com.springcore.standalone.collections.revision.Family" name="family">
+	<property name="familyMemberName" ref="MembersName"/>
+	<property name="familyMemberAge" ref="MembersAge"/>
+	<property name="familyDetail"  ref="MembersDetail"/>
+</bean>
+
+</beans>

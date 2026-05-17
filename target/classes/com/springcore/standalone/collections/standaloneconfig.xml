@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xmlns:context="http://www.springframework.org/schema/context"
+ xmlns:p="http://www.springframework.org/schema/p"
+xmlns:util="http://www.springframework.org/schema/util"
+ xsi:schemaLocation="
+ http://www.springframework.org/schema/beans 
+ https://www.springframework.org/schema/beans/spring-beans.xsd
+ http://www.springframework.org/schema/context 
+ https://www.springframework.org/schema/context/spring-context.xsd
+ http://www.springframework.org/schema/util 
+ https://www.springframework.org/schema/util/spring-util.xsd
+ ">
+
+<!-- Standalone List -->
+
+<util:list list-class="java.util.LinkedList" id="mybestfreindlist">
+	<value>Harsh</value>
+	<value>Hani</value>
+	<value>Krishna</value>
+	<value>Akash</value>
+</util:list>
+
+<!-- Standalone Map -->
+
+<util:map map-class="java.util.HashMap" id="myfeesStructure">
+	<entry key="Spring Framework" value="8000"/>
+	<entry key="Java" value="5000"/>
+	<entry key="Python Framework" value="5000"/>
+</util:map>
+
+<!-- Standalone Property -->
+
+<util:properties id="dbConfig">
+	<prop key="Driver">com.mysql.jdbc.Driver</prop>
+	<prop key="username">Harsh Rathore</prop>
+	<prop key="password">Harsh@aA1234</prop>	
+</util:properties>
+
+<bean class="com.springcore.standalone.collections.Person" name="person">
+	<property name="freinds" ref="mybestfreindlist"/>
+	<property name="feesStructure" ref="myfeesStructure"/>
+	<property name="props" ref="dbConfig"/>
+</bean>
+
+</beans>

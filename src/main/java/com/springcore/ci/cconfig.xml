@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xmlns:context="http://www.springframework.org/schema/context"
+ xmlns:p="http://www.springframework.org/schema/p"
+ xmlns:c="http://www.springframework.org/schema/c"
+ xsi:schemaLocation="
+ http://www.springframework.org/schema/beans 
+ https://www.springframework.org/schema/beans/spring-beans.xsd
+ http://www.springframework.org/schema/context 
+ https://www.springframework.org/schema/context/spring-context.xsd">
+
+<bean name="person" class="com.springcore.ci.Person">
+
+    <constructor-arg value="Harsh"/>
+    <constructor-arg value="21"/>
+    <constructor-arg ref="certi"/>
+
+    <constructor-arg>
+        <list>
+            <value>1. Completed Java Basic</value>
+            <value>2. Completed Advanced Java</value>
+        </list>
+    </constructor-arg>
+
+</bean>
+
+<bean class="com.springcore.ci.Addition" name="add">
+	<constructor-arg value="21"/>
+	<constructor-arg value="41"/>
+</bean>
+
+
+<bean name="certi" class="com.springcore.ci.Certi" c:name = "Java Developer">	
+</bean>
+
+</beans>

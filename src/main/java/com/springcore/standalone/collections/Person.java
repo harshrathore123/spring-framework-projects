@@ -1,0 +1,46 @@
+package com.springcore.standalone.collections;
+
+import java.util.List;
+import java.util.Map;
+import java.util.Properties;
+
+public class Person {
+	private List<String> freinds;
+	private Map<String,Integer> feesStructure;
+	private Properties props;
+
+	
+	public List<String> getFreinds() {
+		return freinds;
+	}
+
+	public void setFreinds(List<String> freinds) {
+		this.freinds = freinds;
+	}
+
+	public Map<String, Integer> getFeesStructure() {
+		return feesStructure;
+	}
+
+	public void setFeesStructure(Map<String, Integer> feesStructure) {
+		this.feesStructure = feesStructure;
+	}
+	
+	
+	public Properties getProps() {
+		return props;
+	}
+
+	public void setProps(Properties props) {
+		this.props = props;
+	}
+
+	@Override
+	public String toString() {
+		return "Person [freinds=" + freinds + ", feesStructure=" + feesStructure + ", props=" + props + "]";
+	}
+	
+	
+	
+	
+}
